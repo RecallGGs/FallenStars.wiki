@@ -1,3 +1,3 @@
 # Getting Started
-Find a Skytable in a Moon Temple, or craft a skytable
+Find a Sky Table in a Moon Temple, or crafting a Sky Table.
 ## Star Ingots
